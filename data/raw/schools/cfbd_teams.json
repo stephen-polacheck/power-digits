@@ -460,36 +460,6 @@
     }
   },
   {
-    "id": 1001024,
-    "school": "Albany",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
-    }
-  },
-  {
     "id": 1001026,
     "school": "Albany",
     "mascot": null,
@@ -521,6 +491,36 @@
   },
   {
     "id": 1001029,
+    "school": "Albany",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
+    "id": 1001024,
     "school": "Albany",
     "mascot": null,
     "abbreviation": null,
@@ -3762,9 +3762,9 @@
       "BIR",
       "Birmingham-Southern"
     ],
-    "conference": "Southern Athletic",
+    "conference": null,
     "division": null,
-    "classification": "iii",
+    "classification": null,
     "color": "#000000",
     "alternateColor": "#null",
     "logos": [
@@ -3917,7 +3917,7 @@
     }
   },
   {
-    "id": 1000961,
+    "id": 1000959,
     "school": "Blinn College",
     "mascot": null,
     "abbreviation": null,
@@ -3977,7 +3977,7 @@
     }
   },
   {
-    "id": 1000959,
+    "id": 1000961,
     "school": "Blinn College",
     "mascot": null,
     "abbreviation": null,
@@ -4099,7 +4099,7 @@
       "Bluefield St"
     ],
     "conference": "CIAA",
-    "division": "Northern",
+    "division": null,
     "classification": "ii",
     "color": "#null",
     "alternateColor": "#null",
@@ -4332,7 +4332,7 @@
       "Bowie St"
     ],
     "conference": "CIAA",
-    "division": "Northern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -5007,6 +5007,36 @@
     }
   },
   {
+    "id": 1000939,
+    "school": "Butler C.C.",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
     "id": 1000947,
     "school": "Butler C.C.",
     "mascot": null,
@@ -5038,36 +5068,6 @@
   },
   {
     "id": 1000948,
-    "school": "Butler C.C.",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
-    }
-  },
-  {
-    "id": 1000939,
     "school": "Butler C.C.",
     "mascot": null,
     "abbreviation": null,
@@ -5787,6 +5787,36 @@
     }
   },
   {
+    "id": 1001060,
+    "school": "Carson Newman",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
     "id": 2105,
     "school": "Carson Newman",
     "mascot": "Eagles",
@@ -5835,36 +5865,6 @@
       "constructionYear": null,
       "grass": null,
       "dome": false
-    }
-  },
-  {
-    "id": 1001060,
-    "school": "Carson Newman",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
     }
   },
   {
@@ -6466,6 +6466,36 @@
     }
   },
   {
+    "id": 1001059,
+    "school": "Central State",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
     "id": 2119,
     "school": "Central State",
     "mascot": "Marauders",
@@ -6513,36 +6543,6 @@
       "constructionYear": null,
       "grass": null,
       "dome": false
-    }
-  },
-  {
-    "id": 1001059,
-    "school": "Central State",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
     }
   },
   {
@@ -7049,9 +7049,9 @@
       "CHE",
       "Cheyney"
     ],
-    "conference": "Pennsylvania State Athletic",
+    "conference": null,
     "division": null,
-    "classification": "ii",
+    "classification": null,
     "color": "#000000",
     "alternateColor": "#null",
     "logos": [],
@@ -11167,7 +11167,7 @@
       "Elizabeth City"
     ],
     "conference": "CIAA",
-    "division": "Northern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -11696,7 +11696,7 @@
       "Fay'ville St"
     ],
     "conference": "CIAA",
-    "division": "Southern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -15668,7 +15668,7 @@
     }
   },
   {
-    "id": 1000953,
+    "id": 1000940,
     "school": "Hutchinson C.C.",
     "mascot": null,
     "abbreviation": null,
@@ -15698,7 +15698,7 @@
     }
   },
   {
-    "id": 1000940,
+    "id": 1000953,
     "school": "Hutchinson C.C.",
     "mascot": null,
     "abbreviation": null,
@@ -16078,7 +16078,7 @@
     }
   },
   {
-    "id": 1000964,
+    "id": 1000963,
     "school": "Independence C.C.",
     "mascot": null,
     "abbreviation": null,
@@ -16138,7 +16138,7 @@
     }
   },
   {
-    "id": 1000963,
+    "id": 1000964,
     "school": "Independence C.C.",
     "mascot": null,
     "abbreviation": null,
@@ -17034,7 +17034,7 @@
       "Johnson C Smth"
     ],
     "conference": "CIAA",
-    "division": "Southern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -19398,7 +19398,7 @@
       "Lincoln (PA)"
     ],
     "conference": "CIAA",
-    "division": "Northern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -19678,7 +19678,7 @@
       "Livingstone"
     ],
     "conference": "CIAA",
-    "division": "Southern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -19758,7 +19758,7 @@
       "Lock Haven"
     ],
     "conference": "Pennsylvania State Athletic",
-    "division": "Eastern",
+    "division": "Western",
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -20743,7 +20743,7 @@
     }
   },
   {
-    "id": 1001096,
+    "id": 1001089,
     "school": "Marian",
     "mascot": null,
     "abbreviation": null,
@@ -20773,7 +20773,7 @@
     }
   },
   {
-    "id": 1001089,
+    "id": 1001096,
     "school": "Marian",
     "mascot": null,
     "abbreviation": null,
@@ -22852,6 +22852,36 @@
     }
   },
   {
+    "id": 1001020,
+    "school": "Minnesota Duluth",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
     "id": 134,
     "school": "Minnesota Duluth",
     "mascot": "Bulldogs",
@@ -22899,36 +22929,6 @@
       "constructionYear": null,
       "grass": null,
       "dome": false
-    }
-  },
-  {
-    "id": 1001020,
-    "school": "Minnesota Duluth",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
     }
   },
   {
@@ -27360,9 +27360,9 @@
       "NOT",
       "Notre Dame College"
     ],
-    "conference": "Mountain East",
+    "conference": null,
     "division": null,
-    "classification": "ii",
+    "classification": null,
     "color": "#000000",
     "alternateColor": "#null",
     "logos": [
@@ -30578,6 +30578,36 @@
     }
   },
   {
+    "id": 1001003,
+    "school": "Saint Anselm",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
     "id": 2830,
     "school": "Saint Anselm",
     "mascot": "Hawks",
@@ -30625,36 +30655,6 @@
       "constructionYear": null,
       "grass": null,
       "dome": false
-    }
-  },
-  {
-    "id": 1001003,
-    "school": "Saint Anselm",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
     }
   },
   {
@@ -31651,7 +31651,7 @@
       "Shaw"
     ],
     "conference": "CIAA",
-    "division": "Southern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -33878,7 +33878,7 @@
       "St. Augustine's"
     ],
     "conference": "CIAA",
-    "division": "Southern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -36773,39 +36773,6 @@
     }
   },
   {
-    "id": 3237,
-    "school": "Troy",
-    "mascot": "Vikings",
-    "abbreviation": "HVCC",
-    "alternateNames": [
-      "HVCC",
-      "Hudson"
-    ],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
-    }
-  },
-  {
     "id": 2653,
     "school": "Troy",
     "mascot": "Trojans",
@@ -36853,6 +36820,39 @@
       "constructionYear": 1950,
       "grass": false,
       "dome": false
+    }
+  },
+  {
+    "id": 3237,
+    "school": "Troy",
+    "mascot": "Vikings",
+    "abbreviation": "HVCC",
+    "alternateNames": [
+      "HVCC",
+      "Hudson"
+    ],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
     }
   },
   {
@@ -38624,7 +38624,7 @@
     }
   },
   {
-    "id": 1001082,
+    "id": 1001084,
     "school": "UTRGV",
     "mascot": null,
     "abbreviation": null,
@@ -38654,7 +38654,37 @@
     }
   },
   {
-    "id": 1001084,
+    "id": 1001085,
+    "school": "UTRGV",
+    "mascot": null,
+    "abbreviation": null,
+    "alternateNames": [],
+    "conference": null,
+    "division": null,
+    "classification": null,
+    "color": "#null",
+    "alternateColor": "#null",
+    "logos": null,
+    "twitter": null,
+    "location": {
+      "id": null,
+      "name": null,
+      "city": null,
+      "state": null,
+      "zip": null,
+      "countryCode": null,
+      "timezone": null,
+      "latitude": null,
+      "longitude": null,
+      "elevation": null,
+      "capacity": null,
+      "constructionYear": null,
+      "grass": null,
+      "dome": null
+    }
+  },
+  {
+    "id": 1001082,
     "school": "UTRGV",
     "mascot": null,
     "abbreviation": null,
@@ -38715,36 +38745,6 @@
   },
   {
     "id": 1001081,
-    "school": "UTRGV",
-    "mascot": null,
-    "abbreviation": null,
-    "alternateNames": [],
-    "conference": null,
-    "division": null,
-    "classification": null,
-    "color": "#null",
-    "alternateColor": "#null",
-    "logos": null,
-    "twitter": null,
-    "location": {
-      "id": null,
-      "name": null,
-      "city": null,
-      "state": null,
-      "zip": null,
-      "countryCode": null,
-      "timezone": null,
-      "latitude": null,
-      "longitude": null,
-      "elevation": null,
-      "capacity": null,
-      "constructionYear": null,
-      "grass": null,
-      "dome": null
-    }
-  },
-  {
-    "id": 1001085,
     "school": "UTRGV",
     "mascot": null,
     "abbreviation": null,
@@ -39362,7 +39362,7 @@
       "Virginia St"
     ],
     "conference": "CIAA",
-    "division": "Northern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -39462,7 +39462,7 @@
       "Virginia Union"
     ],
     "conference": "CIAA",
-    "division": "Northern",
+    "division": null,
     "classification": "ii",
     "color": "#000000",
     "alternateColor": "#null",
@@ -42598,7 +42598,7 @@
       "Winston-Salem"
     ],
     "conference": "CIAA",
-    "division": "Southern",
+    "division": null,
     "classification": "ii",
     "color": "#bb0100",
     "alternateColor": "#null",
